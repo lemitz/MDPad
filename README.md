@@ -107,8 +107,8 @@ The installer registers MDPad as an editor for `.md` and `.markdown`, but Window
 
 Requirements:
 
-- [Node.js](https://nodejs.org) 20.19+ or 22.12+
-- [Rust](https://rustup.rs) stable (1.77 or newer)
+- [Node.js](https://nodejs.org) 22.22.2+ within 22.x, 24.15.0+ within 24.x, or 26+ (required by the frontend test dependencies; use a current LTS release)
+- [Rust](https://rustup.rs), current stable (the locked Tauri dependencies may require a newer compiler than the crate's declared `rust-version`)
 - The usual [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) for Windows (MSVC build tools, WebView2)
 
 ```bash
